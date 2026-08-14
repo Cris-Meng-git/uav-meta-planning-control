@@ -1,0 +1,12 @@
+{
+  "horizon_s": 0.5,
+  "nominal_coverage": 0.95,
+  "train_episodes": 28,
+  "calibration_episodes": 6,
+  "test_episodes": 6,
+  "test_coverage": 0.9573934837092731,
+  "test_mean_width_m": 0.14992772837245938,
+  "test_target_mean_m": 0.10376483162746643,
+  "test_exceedance_mean_m": 0.0008198766496786756,
+  "samples": 5320
+}

@@ -1,0 +1,9 @@
+[project]
+name = "uav-meta-benchmark"
+version = "0.1.0"
+description = "Meta-learned dynamics adaptation for coordinated UAV trajectory planning and control"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[tool.setuptools]
+packages = ["uav_meta_benchmark"]

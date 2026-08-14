@@ -1,0 +1,16 @@
+{
+  "paired_episodes": 20,
+  "candidate_success_gains": 13,
+  "candidate_success_losses": 0,
+  "collisions_avoided": 0,
+  "new_collisions": 0,
+  "mean_rmse_change_m": -0.28334494904511104,
+  "median_rmse_change_m": -0.2384888154602758,
+  "relative_mean_rmse_reduction": 0.697995368570705,
+  "mean_rmse_change_95pct_bootstrap_ci_m": [
+    -0.3665293447999993,
+    -0.20277507560678942
+  ],
+  "rmse_improved_episodes": 20,
+  "interpretation_limit": "This paired comparison does not isolate individual environment factors; interpret it together with the exact experiment configuration and ablations."
+}

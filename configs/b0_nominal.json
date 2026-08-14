@@ -1,0 +1,15 @@
+{
+  "name": "b0_nominal",
+  "seed": 7,
+  "dt": 0.01,
+  "duration": 10.0,
+  "output_dir": "runs",
+  "planner": {
+    "start": [0.0, 0.0, 0.0],
+    "goal": [5.0, 0.0, 2.0],
+    "travel_time": 8.0,
+    "clearance": 0.35,
+    "obstacles": [{"center": [2.5, 0.0, 1.0], "radius": 0.45}]
+  },
+  "randomization": {"enabled": false}
+}

@@ -1,0 +1,24 @@
+{
+  "paired_episodes": 200,
+  "baseline_collisions": 9,
+  "candidate_collisions": 5,
+  "baseline_collision_rate": 0.045,
+  "candidate_collision_rate": 0.025,
+  "baseline_collision_rate_wilson_95": [
+    0.023852543001492997,
+    0.0832967040018196
+  ],
+  "candidate_collision_rate_wilson_95": [
+    0.010724719651761264,
+    0.05717834040664198
+  ],
+  "collisions_avoided": 4,
+  "collisions_introduced": 0,
+  "mcnemar_exact_two_sided_p": 0.125,
+  "mean_clearance_change_m": 0.04320156102175567,
+  "mean_clearance_change_bootstrap_95_m": [
+    0.04023825330804835,
+    0.04646727187323653
+  ],
+  "clearance_improved_episodes": 200
+}

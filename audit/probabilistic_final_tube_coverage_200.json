@@ -1,0 +1,11 @@
+{
+  "episodes": 200,
+  "samples": 26600,
+  "horizon_s": 0.5,
+  "coverage": 0.937781954887218,
+  "mean_width_m": 0.14509257545837959,
+  "mean_target_m": 0.11018365457994216,
+  "mean_exceedance_m": 0.0025056610264275895,
+  "episodes_below_90pct_coverage": 40,
+  "worst_episode_coverage": 0.7518796992481203
+}
