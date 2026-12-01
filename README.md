@@ -104,6 +104,8 @@ See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for the experiment-to-artifact map.
 
 ## Citation
 
-Citation metadata will be added when the accompanying paper receives a
-persistent identifier.
+Meng, Q., Yang, H., Jiang, B., Tang, Q., & Zhang, X. (2026).
+Embodied Fault-Tolerant Planning and Control for UAVs with Unknown Faults:
+A Meta-Learning Approach. *Low-Altitude Vehicle Dynamics and Control*.
+https://doi.org/10.47852/bonviewLVDC620212096
 
